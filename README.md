@@ -23,7 +23,7 @@ I distinguish implemented features from planned work and aim to document wiring,
 | **AccidentGuard** | Embedded/IoT safety-oriented project | [View repository](https://github.com/NirmalyaLenka/AccidentGuard) |
 | **SolarGuard Pro** | Wireless solar-farm monitoring concept | [View repository](https://github.com/NirmalyaLenka/-SolarGuard-Pro-Wireless-Solar-Farm-Monitor) |
 | **GreenHouse-IQ** | Smart irrigation and greenhouse monitoring | [View repository](https://github.com/NirmalyaLenka/GreenHouse-IQ-Smart-Irrigation-System) |
-| **ESP32 OTA Power Monitor** | ESP32 power-monitoring project with OTA-oriented workflow | [View repository](https://github.com/NirmalyaLenka/ESP32-OTA-Power-Monitor) |
+| **ESP32 DC Power Monitor** | ESP32 voltage/current monitoring with an OLED and Wi-Fi dashboard; firmware updates currently use USB/serial, not OTA | [View repository](https://github.com/NirmalyaLenka/ESP32-OTA-Power-Monitor) |
 | **BPUT Line-Following Robot** | Competition-oriented line-following robot work | [View repository](https://github.com/NirmalyaLenka/LINE-FOLLOWING-ROBOT-FOR-BPUT-ROBO-COMP) |
 | **ESP32 Wireless Lyrics Display** | Wireless display experiment | [View repository](https://github.com/NirmalyaLenka/ESP32-Wireless-Lyrics-Display) |
 
