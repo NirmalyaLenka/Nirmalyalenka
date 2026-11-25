@@ -65,8 +65,3 @@ This profile repository currently contains only this `README.md`. The previous v
 - **Changes:** Replaced the image-heavy layout with a lightweight profile page, removed missing local asset references, added a concise project table, clarified technology proficiency, and corrected the power-monitor entry to state that OTA updates are not implemented.
 - **Verification:** No application code exists in this profile repository to build or test. Project implementation status should be checked in each linked repository.
 
-## Contact
-
-Maintained up to 25 November 2026.
-
-If you encounter any problems, please contact [carmodbhai@gmail.com](mailto:carmodbhai@gmail.com).
