@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Nirmalya Lenka — embedded systems, IoT and robotics</title>
+  <desc id="desc">A dark circuit-board-inspired banner with animated signal traces and a glowing microcontroller motif.</desc>
+  <rect width="1200" height="340" rx="24" fill="#07111f"/>
+  <g stroke="#163447" stroke-width="1" opacity=".8">
+    <path d="M0 42H1200M0 82H1200M0 122H1200M0 162H1200M0 202H1200M0 242H1200M0 282H1200M0 322H1200"/>
+    <path d="M40 0V340M80 0V340M120 0V340M160 0V340M200 0V340M240 0V340M280 0V340M320 0V340M360 0V340M400 0V340M440 0V340M480 0V340M520 0V340M560 0V340M600 0V340M640 0V340M680 0V340M720 0V340M760 0V340M800 0V340M840 0V340M880 0V340M920 0V340M960 0V340M1000 0V340M1040 0V340M1080 0V340M1120 0V340M1160 0V340"/>
+  </g>
+  <g fill="none" stroke="#155e75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 70H32V102H72V138H150"/>
+    <path d="M0 254H50V224H90V194H156"/>
+    <path d="M1200 70H1160V102H1125V130H1080"/>
+    <path d="M1200 274H1152V246H1118V216H1076"/>
+    <path d="M430 0V28H462V54H500"/>
+    <path d="M660 340V311H700V286H742"/>
+  </g>
+  <g fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" stroke-dasharray="12 22">
+    <path d="M0 70H32V102H72V138H150">
+      <animate attributeName="stroke-dashoffset" values="0;-136" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1200 70H1160V102H1125V130H1080">
+      <animate attributeName="stroke-dashoffset" values="0;136" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 254H50V224H90V194H156">
+      <animate attributeName="stroke-dashoffset" values="0;-136" dur="5.8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#67e8f9">
+    <circle cx="150" cy="138" r="5"><animate attributeName="opacity" values=".35;1;.35" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="156" cy="194" r="5"><animate attributeName="opacity" values="1;.35;1" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1080" cy="130" r="5"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="1076" cy="216" r="5"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="76" y="66" font-size="16" font-weight="700" fill="#67e8f9" letter-spacing="4">ENGINEERING / BUILD LOG</text>
+    <text x="74" y="137" font-size="51" font-weight="800" fill="#f8fafc">NIRMALYA LENKA</text>
+    <text x="78" y="186" font-size="26" font-weight="600" fill="#67e8f9">Embedded Systems · IoT · Robotics</text>
+    <text x="79" y="230" font-size="17" fill="#cbd5e1">From sensors and firmware to practical prototypes.</text>
+    <rect x="78" y="260" width="282" height="39" rx="19" fill="#0b2736" stroke="#155e75"/>
+    <circle cx="99" cy="279" r="5" fill="#4ade80"><animate attributeName="r" values="4;6;4" dur="1.8s" repeatCount="indefinite"/></circle>
+    <text x="116" y="285" font-size="14" fill="#d1fae5" font-family="Consolas, monospace">BUILD  /  MEASURE  /  VERIFY</text>
+  </g>
+  <g transform="translate(850 75)">
+    <g stroke="#22d3ee" stroke-width="4" stroke-linecap="round">
+      <path d="M35 0V-23M70 0V-23M105 0V-23M140 0V-23M175 0V-23M35 190V213M70 190V213M105 190V213M140 190V213M175 190V213"/>
+      <path d="M0 35H-23M0 70H-23M0 105H-23M0 140H-23M210 35H233M210 70H233M210 105H233M210 140H233"/>
+    </g>
+    <rect x="0" y="0" width="210" height="190" rx="16" fill="#0b2534" stroke="#22d3ee" stroke-width="3"/>
+    <rect x="26" y="26" width="158" height="138" rx="10" fill="#0f172a" stroke="#155e75" stroke-width="2"/>
+    <rect x="57" y="57" width="96" height="76" rx="8" fill="#0b2736" stroke="#67e8f9" stroke-width="2"/>
+    <g fill="#67e8f9">
+      <circle cx="44" cy="44" r="4"/><circle cx="166" cy="44" r="4"/>
+      <circle cx="44" cy="146" r="4"/><circle cx="166" cy="146" r="4"/>
+    </g>
+    <text x="105" y="87" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#94a3b8">GPIO</text>
+    <text x="105" y="108" text-anchor="middle" font-family="Consolas, monospace" font-size="21" font-weight="700" fill="#f8fafc">MCU</text>
+    <path d="M73 119H137" stroke="#22d3ee" stroke-width="2" stroke-dasharray="5 5">
+      <animate attributeName="stroke-dashoffset" values="0;-20" dur="1.5s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="105" cy="95" r="70" fill="none" stroke="#22d3ee" stroke-width="1" opacity=".35">
+      <animate attributeName="opacity" values=".15;.6;.15" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <text x="1120" y="316" font-family="Consolas, monospace" font-size="11" text-anchor="end" fill="#64748b">HARDWARE × SOFTWARE</text>
+</svg>

@@ -1,67 +1,102 @@
-# Nirmalya Lenka
+<p align="center">
+  <img src="assets/profile-hero.svg" alt="Nirmalya Lenka — Embedded Systems, IoT and Robotics" width="100%" />
+</p>
 
-**Engineering student | Embedded systems · IoT · Robotics · Software**
+<p align="center">
+  <a href="https://github.com/NirmalyaLenka"><img src="https://img.shields.io/badge/GitHub-NirmalyaLenka-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
+  <a href="mailto:carmodbhai@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email contact" /></a>
+  <img src="https://komarev.com/ghpvc/?username=NirmalyaLenka&style=for-the-badge&color=0891b2" alt="Profile views counter" />
+</p>
 
-I build and document practical projects that connect firmware with sensors, actuators, and user-facing interfaces. Most of my hands-on work centers on ESP32/Arduino systems, I²C and UART peripherals, wireless communication, and small automation or robotics prototypes.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=750&color=67E8F9&center=true&vCenter=true&width=750&lines=Embedded+systems+%2B+real-world+prototypes;Sensors+%E2%86%92+firmware+%E2%86%92+useful+interfaces;Build.+Measure.+Debug.+Document." alt="Animated text: embedded systems, prototypes, sensors, firmware, and debugging" />
+</p>
 
-## Current focus
+# Hey, I'm Nirmalya 👋
 
-- **Embedded firmware:** C/C++, ESP32, Arduino, sensor integration, GPIO, I²C, UART
-- **Connected systems:** Wi-Fi, BLE, ESP-NOW, lightweight HTTP/JSON interfaces
-- **Monitoring and control:** OLED displays, web dashboards, thresholds, local automation
-- **Robotics:** line-following and obstacle-detection prototypes
-- **Software tooling:** Git, GitHub, Python and web technologies as project needs require
+Engineering student exploring the meeting point of **embedded firmware, electronics, IoT, robotics, and practical software**.
 
-I distinguish implemented features from planned work and aim to document wiring, dependencies, file paths, limitations, and test status instead of presenting a prototype as production-ready.
+I like projects where the whole chain matters: understand the problem, choose the hardware, check power and signal limits, build the firmware, make the interface useful, then document what actually works. I try to distinguish implemented features from plans and unverified assumptions.
 
-## Selected projects
+## ⚡ What I'm working with
 
-| Project | Focus | Repository |
-| --- | --- | --- |
-| **SAFE-X** | PPE compliance and worker-access prototype combining computer vision, dashboard workflows, and RFID | [View repository](https://github.com/NirmalyaLenka/SAFE-X-Project) |
-| **SAFFRON-AERO** | Offline ESP32 climate-control prototype for saffron cultivation, with phase-based settings and recovery planning | [View repository](https://github.com/NirmalyaLenka/air-conditioned-kesar-farming-usind-addaptive-ai) |
-| **AccidentGuard** | Embedded/IoT safety-oriented project | [View repository](https://github.com/NirmalyaLenka/AccidentGuard) |
-| **SolarGuard Pro** | Wireless solar-farm monitoring concept | [View repository](https://github.com/NirmalyaLenka/-SolarGuard-Pro-Wireless-Solar-Farm-Monitor) |
-| **GreenHouse-IQ** | Smart irrigation and greenhouse monitoring | [View repository](https://github.com/NirmalyaLenka/GreenHouse-IQ-Smart-Irrigation-System) |
-| **ESP32 DC Power Monitor** | ESP32 voltage/current monitoring with an OLED and Wi-Fi dashboard; firmware updates currently use USB/serial, not OTA | [View repository](https://github.com/NirmalyaLenka/ESP32-OTA-Power-Monitor) |
-| **BPUT Line-Following Robot** | Competition-oriented line-following robot work | [View repository](https://github.com/NirmalyaLenka/LINE-FOLLOWING-ROBOT-FOR-BPUT-ROBO-COMP) |
-| **ESP32 Wireless Lyrics Display** | Wireless display experiment | [View repository](https://github.com/NirmalyaLenka/ESP32-Wireless-Lyrics-Display) |
+| Area | Tools and topics |
+|---|---|
+| Embedded firmware | C/C++, ESP32 family, Arduino-compatible boards, GPIO, PWM, interrupts |
+| Sensors and interfaces | I²C, SPI, UART, ToF distance sensors, temperature/humidity, current/voltage sensing |
+| Connected systems | Wi-Fi, BLE, ESP-NOW, lightweight HTTP/JSON dashboards |
+| Robotics | Line-following, obstacle detection, motor control, real-time sensor handling |
+| Electronics | Power budgeting, protection, component selection, PCB layout and trace-width estimates |
+| Development | Python, Git, GitHub Actions, Arduino IDE, Windows/Linux |
 
-Project maturity differs: check each repository's README for the current implementation, hardware setup, known limitations, and verification status.
+*This is a list of areas I work with or explore, not a claim of equal proficiency in every tool.*
 
-## Technical areas
+## 🛠️ Selected projects
 
-- **Microcontrollers:** ESP32 family, Arduino-compatible boards
-- **Interfaces:** GPIO, I²C, SPI, UART, PWM
-- **Sensors and peripherals:** ToF distance sensors, accelerometers, temperature/humidity sensors, current/voltage sensors, rotary encoders, OLEDs, RFID
-- **Wireless:** Wi-Fi, Bluetooth Low Energy, ESP-NOW
-- **Programming:** C/C++, Python, JavaScript/TypeScript
-- **Development:** Arduino IDE, Git, GitHub, Windows/Linux
+| Project | What it explores |
+|---|---|
+| [**SAFE-X**](https://github.com/NirmalyaLenka/SAFE-X-Project) | PPE-compliance and worker-access prototype combining computer vision, a dashboard, and RFID workflows |
+| [**SAFFRON-AERO**](https://github.com/NirmalyaLenka/air-conditioned-kesar-farming-usind-addaptive-ai) | Offline ESP32 climate-control work for saffron cultivation, phase-based settings, and recovery planning |
+| [**Electronics & PCB Mentor**](https://github.com/NirmalyaLenka/electronics-project-pcb-mentor) | Electronics reference guides, component-selection notes, power and PCB fundamentals, and a Python trace-width estimator |
+| [**AccidentGuard**](https://github.com/NirmalyaLenka/AccidentGuard) | Embedded/IoT safety-oriented project |
+| [**SolarGuard Pro**](https://github.com/NirmalyaLenka/-SolarGuard-Pro-Wireless-Solar-Farm-Monitor) | Wireless solar-farm monitoring concept |
+| [**GreenHouse-IQ**](https://github.com/NirmalyaLenka/GreenHouse-IQ-Smart-Irrigation-System) | Smart irrigation and greenhouse monitoring |
+| [**ESP32 DC Power Monitor**](https://github.com/NirmalyaLenka/ESP32-OTA-Power-Monitor) | Voltage/current monitoring with OLED and Wi-Fi dashboard; firmware updates currently use USB/serial, not OTA |
+| [**BPUT Line-Following Robot**](https://github.com/NirmalyaLenka/LINE-FOLLOWING-ROBOT-FOR-BPUT-ROBO-COMP) | Competition-oriented line-following robot work |
+| [**Wireless Lyrics Display**](https://github.com/NirmalyaLenka/ESP32-Wireless-Lyrics-Display) | Wireless display experiment |
 
-This list describes areas I work with or explore; it is not a claim of equal proficiency across every technology.
+**Project maturity varies.** Open each repository's README for its latest implementation state, wiring, dependencies, known limitations, and evidence of testing.
 
-## How I approach projects
+## 📊 GitHub activity
 
-1. Define the problem and the minimum working prototype.
-2. Check pinouts, voltage limits, power requirements, and dependencies.
-3. Keep firmware, wiring, BOM, and setup instructions aligned.
-4. Test on the actual hardware where possible and record what was—and was not—verified.
-5. Track limitations and next steps instead of hiding unfinished work.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NirmalyaLenka&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics card" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NirmalyaLenka&layout=compact&hide_border=true&theme=tokyonight" alt="Language distribution across public repositories" />
+</p>
 
-## Explore more
+<p align="center">
+  <sub>These cards are generated by third-party services and can occasionally be unavailable or rate-limited. Language distribution is not a measure of engineering proficiency.</sub>
+</p>
 
-- [All repositories](https://github.com/NirmalyaLenka?tab=repositories)
-- [Recent project activity](https://github.com/NirmalyaLenka?tab=activity)
-- [Open an issue or discussion in a project repository](https://github.com/NirmalyaLenka)
+## 🐍 Contribution animation
 
-## Repository structure
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NirmalyaLenka/Nirmalyalenka/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NirmalyaLenka/Nirmalyalenka/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/NirmalyaLenka/Nirmalyalenka/output/github-snake.svg" alt="Animated snake traversing the GitHub contribution graph" width="100%" />
+  </picture>
+</p>
 
-This profile repository currently contains only this `README.md`. The previous version referenced local animation and icon files under `assets/`, but those files were not present in the tracked root listing. Those broken image references have been removed rather than replaced with unverified external assets.
+The repository's GitHub Actions workflow generates the contribution animation on pushes to \`main\`, on a daily schedule, and when manually dispatched. It publishes generated images to the \`output\` branch.
 
-## Maintenance & audit
+## 🧭 My engineering workflow
 
-- **Last updated:** 15 November 2026
-- **Review scope:** Checked profile README references against the tracked repository root and reviewed project links and technology claims.
-- **Changes:** Replaced the image-heavy layout with a lightweight profile page, removed missing local asset references, added a concise project table, clarified technology proficiency, and corrected the power-monitor entry to state that OTA updates are not implemented.
-- **Verification:** No application code exists in this profile repository to build or test. Project implementation status should be checked in each linked repository.
+1. **Define the requirement.** Identify inputs, outputs, constraints, cost, and what success means.
+2. **Check the hardware first.** Verify pinouts, logic levels, current draw, heat, connector ratings, and component datasheets.
+3. **Build in small steps.** Test power, interfaces, sensors, actuators, and firmware incrementally.
+4. **Record evidence.** Separate a calculated estimate from a simulation, a bench measurement, and a feature that has not yet been tested.
+5. **Document the hand-off.** Keep wiring, BOM, setup, known limitations, and recovery steps close to the code.
 
+## 🔗 Explore and connect
+
+<p>
+  <a href="https://github.com/NirmalyaLenka?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20repositories-0f172a?style=for-the-badge&logo=github" alt="Explore all repositories" /></a>
+  <a href="https://github.com/NirmalyaLenka?tab=activity"><img src="https://img.shields.io/badge/Activity-Recent%20work-0e7490?style=for-the-badge" alt="Recent GitHub activity" /></a>
+  <a href="mailto:carmodbhai@gmail.com"><img src="https://img.shields.io/badge/Contact-carmodbhai%40gmail.com-166534?style=for-the-badge&logo=gmail&logoColor=white" alt="Send email" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/profile-footer.svg" alt="Build with curiosity, test real hardware, and document the details" width="100%" />
+</p>
+
+---
+
+### Maintenance & audit
+
+- **Last updated:** 28 November 2026
+- **Review scope:** Profile README, selected project links, animation assets, and contribution-animation workflow.
+- **Changes:** Added a self-hosted animated header/footer, a typing effect, profile badges, project navigation, optional GitHub activity cards, and an automatically regenerated contribution snake.
+- **Verification:** Selected repository links were checked through GitHub metadata. The workflow must complete successfully before the contribution-snake images are available. No application code or hardware behaviour is tested by this profile repository.
+
+Questions, corrections, or collaboration: **[carmodbhai@gmail.com](mailto:carmodbhai@gmail.com)**.

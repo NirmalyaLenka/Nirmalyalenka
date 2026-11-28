@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="96" viewBox="0 0 1200 96" role="img" aria-labelledby="title desc">
+  <title id="title">Build, measure, verify</title>
+  <desc id="desc">A subtle cyan circuit line animation used as a profile footer.</desc>
+  <path d="M0 48H180L204 24H325L349 48H470L492 28H640L660 48H785L810 26H940L962 48H1200" fill="none" stroke="#155e75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 48H180L204 24H325L349 48H470L492 28H640L660 48H785L810 26H940L962 48H1200" fill="none" stroke="#67e8f9" stroke-width="3" stroke-dasharray="18 28" stroke-linecap="round" stroke-linejoin="round">
+    <animate attributeName="stroke-dashoffset" values="0;-92" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <g fill="#67e8f9">
+    <circle cx="204" cy="24" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="492" cy="28" r="4"><animate attributeName="opacity" values="1;.3;1" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="810" cy="26" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="962" cy="48" r="4"><animate attributeName="opacity" values="1;.3;1" dur="2.2s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="600" y="82" fill="#64748b" font-family="Segoe UI, Arial, sans-serif" font-size="14" text-anchor="middle" letter-spacing="3">STAY CURIOUS  •  TEST REAL HARDWARE  •  DOCUMENT THE DETAILS</text>
+</svg>
