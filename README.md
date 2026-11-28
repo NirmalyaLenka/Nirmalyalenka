@@ -68,7 +68,7 @@ I like projects where the whole chain matters: understand the problem, choose th
   </picture>
 </p>
 
-The repository's GitHub Actions workflow generates the contribution animation on pushes to \`main\`, on a daily schedule, and when manually dispatched. It publishes generated images to the \`output\` branch.
+The repository's GitHub Actions workflow generates the contribution animation on pushes to `main`, on a daily schedule, and when manually dispatched. It publishes generated images to the `output` branch.
 
 ## 🧭 My engineering workflow
 
