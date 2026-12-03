@@ -1,101 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Nirmalya Lenka | Embedded Systems, IoT and Robotics</title>
-  <desc id="desc">Animated futuristic engineering banner with circuit traces, a microcontroller illustration, terminal status, and cyan signal pulses.</desc>
+<svg width="820" height="150" viewBox="0 0 820 150" xmlns="http://www.w3.org/2000/svg" font-family="Consolas, 'Courier New', monospace">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#050b16"/>
-      <stop offset=".55" stop-color="#0a1b2b"/>
-      <stop offset="1" stop-color="#10142b"/>
-    </linearGradient>
-    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#12384a"/>
-      <stop offset="1" stop-color="#111b31"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset=".55" stop-color="#818cf8"/>
-      <stop offset="1" stop-color="#34d399"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#244256" stroke-width="1" opacity=".45"/>
-      <circle cx="0" cy="0" r="1.5" fill="#3b7188" opacity=".55"/>
-    </pattern>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
+    <clipPath id="winClip">
+      <rect x="0" y="0" width="820" height="150" rx="10" ry="10"/>
+    </clipPath>
   </defs>
 
-  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
-  <path d="M0 12H1200M0 348H1200" stroke="url(#accent)" stroke-width="2" opacity=".75"/>
+  <g clip-path="url(#winClip)">
+    <rect x="0" y="0" width="820" height="150" fill="#0d1117"/>
+    <rect x="0" y="0" width="820" height="30" fill="#161b22"/>
+    <line x1="0" y1="30" x2="820" y2="30" stroke="#21262d" stroke-width="1"/>
 
-  <!-- Circuit routes -->
-  <g fill="none" stroke="#155e75" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
-    <path d="M0 82H36V112H76V148H148"/>
-    <path d="M0 278H48V246H94V214H154"/>
-    <path d="M1200 72H1166V100H1124V128H1090"/>
-    <path d="M1200 286H1152V258H1114V230H1080"/>
-    <path d="M410 0V22H442V45H474"/>
-    <path d="M660 360V326H700V302H742"/>
-    <path d="M300 360V326H328V302H365"/>
+    <circle cx="20" cy="15" r="6" fill="#ff5f56"/>
+    <circle cx="40" cy="15" r="6" fill="#ffbd2e"/>
+    <circle cx="60" cy="15" r="6" fill="#27c93f"/>
+    <text x="410" y="19" text-anchor="middle" font-size="12" fill="#8b949e">nirmalya@embedded-lab: ~</text>
+
+    <text x="20" y="58" font-size="15" fill="#3fb950">guest@github</text>
+    <text x="118" y="58" font-size="15" fill="#8b949e">:</text>
+    <text x="126" y="58" font-size="15" fill="#58a6ff">~$</text>
+    <rect x="150" y="46" width="9" height="16" fill="#58a6ff">
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.4;0.45;0.9;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="20" y="100" font-size="20" fill="#c9d1d9">
+      <tspan>&gt; whoami</tspan>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0125;0.2208;0.2333;1" dur="24s" repeatCount="indefinite"/>
+    </text>
+    <text x="20" y="100" font-size="20" fill="#58a6ff">
+      <tspan>Nirmalya Lenka -- Embedded Systems &amp; IoT Engineer</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.2625;0.4708;0.4833;1" dur="24s" repeatCount="indefinite"/>
+    </text>
+    <text x="20" y="100" font-size="20" fill="#c9d1d9">
+      <tspan>&gt; cat interests.txt</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.5125;0.7208;0.7333;1" dur="24s" repeatCount="indefinite"/>
+    </text>
+    <text x="20" y="100" font-size="20" fill="#3fb950">
+      <tspan>PCB Design -- FPGA -- Edge AI -- ESP32 -- Robotics</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.75;0.7625;0.9708;0.9833;1" dur="24s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="20" y="130" font-size="13" fill="#484f58">Odisha, India -- open to internships in embedded systems and IoT</text>
   </g>
-  <g fill="none" stroke="#67e8f9" stroke-width="3" stroke-dasharray="10 22" stroke-linecap="round">
-    <path d="M0 82H36V112H76V148H148"><animate attributeName="stroke-dashoffset" values="0;-128" dur="4.8s" repeatCount="indefinite"/></path>
-    <path d="M0 278H48V246H94V214H154"><animate attributeName="stroke-dashoffset" values="0;128" dur="5.6s" repeatCount="indefinite"/></path>
-    <path d="M1200 72H1166V100H1124V128H1090"><animate attributeName="stroke-dashoffset" values="0;128" dur="5.1s" repeatCount="indefinite"/></path>
-    <path d="M1200 286H1152V258H1114V230H1080"><animate attributeName="stroke-dashoffset" values="0;-128" dur="6s" repeatCount="indefinite"/></path>
-  </g>
-  <g fill="#67e8f9" filter="url(#glow)">
-    <circle cx="148" cy="148" r="4"><animate attributeName="opacity" values=".3;1;.3" dur="2.2s" repeatCount="indefinite"/></circle>
-    <circle cx="154" cy="214" r="4"><animate attributeName="opacity" values="1;.3;1" dur="2.8s" repeatCount="indefinite"/></circle>
-    <circle cx="1090" cy="128" r="4"><animate attributeName="opacity" values=".25;1;.25" dur="2.4s" repeatCount="indefinite"/></circle>
-  </g>
-
-  <!-- Identity and terminal -->
-  <g font-family="Segoe UI, Arial, sans-serif">
-    <rect x="56" y="38" width="440" height="30" rx="15" fill="#0b2736" stroke="#155e75"/>
-    <circle cx="75" cy="53" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/></circle>
-    <text x="88" y="58" font-size="12" font-weight="700" fill="#a5f3fc" letter-spacing="2.4">ENGINEERING PROFILE / 001</text>
-
-    <text x="55" y="126" font-size="43" font-weight="800" fill="#f8fafc" letter-spacing="1.2">NIRMALYA LENKA</text>
-    <rect x="58" y="145" width="392" height="3" rx="1.5" fill="url(#accent)"/>
-    <text x="58" y="180" font-size="23" font-weight="650" fill="#67e8f9">Embedded Systems · IoT · Robotics</text>
-    <text x="59" y="210" font-size="16" fill="#cbd5e1">Sensors → firmware → practical prototypes.</text>
-
-    <rect x="58" y="238" width="410" height="72" rx="12" fill="#071421" stroke="#244256"/>
-    <text x="76" y="260" font-family="Consolas, monospace" font-size="12" fill="#64748b">nirmalya@embedded-lab:~$</text>
-    <text x="76" y="282" font-family="Consolas, monospace" font-size="14" fill="#a7f3d0">build --measure --verify</text>
-    <rect x="286" y="269" width="8" height="16" fill="#67e8f9"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
-    <text x="59" y="333" font-size="11" fill="#64748b" letter-spacing="1.5">HARDWARE MINDED. EVIDENCE DRIVEN.</text>
-  </g>
-
-  <!-- Microcontroller module -->
-  <g transform="translate(820 76)">
-    <rect x="0" y="0" width="300" height="222" rx="20" fill="#071421" stroke="#155e75" stroke-width="2"/>
-    <rect x="12" y="12" width="276" height="198" rx="14" fill="url(#chip)" stroke="#22d3ee" stroke-opacity=".7"/>
-    <g stroke="#67e8f9" stroke-width="3" stroke-linecap="round">
-      <path d="M42 12V-9M78 12V-9M114 12V-9M150 12V-9M186 12V-9M222 12V-9M258 12V-9"/>
-      <path d="M42 210V231M78 210V231M114 210V231M150 210V231M186 210V231M222 210V231M258 210V231"/>
-      <path d="M12 42H-9M12 78H-9M12 114H-9M12 150H-9M288 42H309M288 78H309M288 114H309M288 150H309"/>
-    </g>
-    <rect x="49" y="44" width="202" height="132" rx="12" fill="#081322" stroke="#31566a"/>
-    <rect x="75" y="64" width="150" height="92" rx="10" fill="#0b2736" stroke="#67e8f9" stroke-width="1.5"/>
-    <g fill="#67e8f9">
-      <circle cx="62" cy="57" r="3"/><circle cx="238" cy="57" r="3"/>
-      <circle cx="62" cy="163" r="3"/><circle cx="238" cy="163" r="3"/>
-    </g>
-    <text x="150" y="91" text-anchor="middle" font-family="Consolas, monospace" font-size="12" fill="#94a3b8" letter-spacing="2">SYSTEM CORE</text>
-    <text x="150" y="121" text-anchor="middle" font-family="Consolas, monospace" font-size="28" font-weight="700" fill="#f8fafc">MCU</text>
-    <path d="M108 137H192" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 7">
-      <animate attributeName="stroke-dashoffset" values="0;-30" dur="1.6s" repeatCount="indefinite"/>
-    </path>
-    <circle cx="150" cy="110" r="83" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".3">
-      <animate attributeName="r" values="76;88;76" dur="4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values=".15;.5;.15" dur="4s" repeatCount="indefinite"/>
-    </circle>
-    <text x="150" y="195" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#a5f3fc" letter-spacing="2">GPIO / I²C / SPI</text>
-  </g>
-
-  <text x="1140" y="334" text-anchor="end" font-family="Consolas, monospace" font-size="10" fill="#64748b" letter-spacing="1.3">HARDWARE × SOFTWARE</text>
 </svg>
+
