@@ -16,6 +16,17 @@
 
 Engineering student exploring the meeting point of **embedded firmware, electronics, IoT, robotics, and practical software**.
 
+<p align="center">
+  <img src="assets/nirmalya-portrait.jpg" alt="Portrait of Nirmalya Lenka" width="260" />
+</p>
+
+<p align="center">
+  <strong>EMBEDDED SYSTEMS · IoT · ROBOTICS · ELECTRONICS</strong><br/>
+  <sub>Design thoughtfully. Build incrementally. Verify with evidence.</sub>
+</p>
+
+> `SYSTEM ONLINE` · Hardware-minded engineering · Firmware experiments · Real-world prototypes
+
 I like projects where the whole chain matters: understand the problem, choose the hardware, check power and signal limits, build the firmware, make the interface useful, then document what actually works. I try to distinguish implemented features from plans and unverified assumptions.
 
 ## ⚡ What I'm working with
@@ -94,9 +105,9 @@ The repository's GitHub Actions workflow generates the contribution animation on
 
 ### Maintenance & audit
 
-- **Last updated:** 28 November 2026
-- **Review scope:** Profile README, selected project links, animation assets, and contribution-animation workflow.
-- **Changes:** Added a self-hosted animated header/footer, a typing effect, profile badges, project navigation, optional GitHub activity cards, and an automatically regenerated contribution snake.
-- **Verification:** Selected repository links were checked through GitHub metadata. The workflow must complete successfully before the contribution-snake images are available. No application code or hardware behaviour is tested by this profile repository.
+- **Last updated:** 3 December 2026
+- **Review scope:** Profile README, portrait reference, selected project links, profile animations, and contribution-animation references.
+- **Changes:** Added a creator portrait section and a compact futuristic engineering identity panel while retaining the existing animated header, typing effect, activity cards, and contribution snake.
+- **Verification:** README text updated through GitHub. The portrait path is referenced as `assets/nirmalya-portrait.jpg`; the image must be present at that exact path on the default branch for GitHub to render it. External cards and generated animations depend on their respective services/workflow. No application code or hardware behaviour is tested by this profile repository.
 
 Questions, corrections, or collaboration: **[carmodbhai@gmail.com](mailto:carmodbhai@gmail.com)**.
