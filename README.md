@@ -1,5 +1,42 @@
+<h1 align="center">Nirmalya Lenka</h1>
+<p align="center">Engineering Student — Embedded Systems | IoT | Robotics | Software</p>
+
 <p align="center">
-  <img src="assets/profile-hero.svg" alt="Nirmalya Lenka — Embedded Systems, IoT and Robotics" width="100%" />
+  <img src="assets/profile-hero.svg" alt="Futuristic embedded-systems profile banner" width="100%" />
+</p>
+
+<table>
+<tr>
+<td width="260" align="center" valign="top">
+
+<img src="assets/nirmalya-portrait.jpg" width="220" alt="Nirmalya Lenka" />
+
+</td>
+<td valign="top">
+
+```text
++------------------------------------------+
+|  user@embedded-lab                        |
+|  > whoami                                 |
+|  Nirmalya Lenka                           |
+|  > cat role.txt                           |
+|  Engineering student, Odisha, India        |
+|  Embedded Systems | IoT | Robotics         |
+|  > cat skills.txt                         |
+|  C / C++ / Python / MicroPython           |
+|  Arduino, ESP32, ESP8266, Raspberry Pi     |
+|  PCB design, FPGA, edge AI                 |
++------------------------------------------+
+```
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Location-Odisha,_India-blue?style=flat-square" alt="location" />
+  <img src="https://img.shields.io/badge/Status-Open_to_internships-success?style=flat-square" alt="status" />
+  <img src="https://img.shields.io/badge/Focus-Embedded_Systems_%26_IoT-orange?style=flat-square" alt="focus" />
 </p>
 
 <p align="center">
@@ -103,11 +140,11 @@ The repository's GitHub Actions workflow generates the contribution animation on
 
 ---
 
-### Maintenance & audit
+### Maintenance & Contact
 
 - **Last updated:** 3 December 2026
-- **Review scope:** Profile README, portrait reference, selected project links, profile animations, and contribution-animation references.
-- **Changes:** Added a creator portrait section and a compact futuristic engineering identity panel while retaining the existing animated header, typing effect, activity cards, and contribution snake.
-- **Verification:** README text updated through GitHub. The portrait path is referenced as `assets/nirmalya-portrait.jpg`; the image must be present at that exact path on the default branch for GitHub to render it. External cards and generated animations depend on their respective services/workflow. No application code or hardware behaviour is tested by this profile repository.
+- **Review scope:** Profile README, creator portrait, selected project links, and existing profile animations.
+- **Changes:** Added a terminal-style creator panel and kept the existing animated hero, typing effect, GitHub activity cards, and contribution animation.
+- **Verification:** Confirmed the hero asset and portrait path are present in the repository. External cards and generated animations depend on their respective services/workflow; no application code or hardware behaviour is tested by this profile repository.
 
 Questions, corrections, or collaboration: **[carmodbhai@gmail.com](mailto:carmodbhai@gmail.com)**.
