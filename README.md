@@ -52,12 +52,8 @@
 # Hey, I'm Nirmalya 👋
 
 Engineering student exploring the meeting point of **embedded firmware, electronics, IoT, robotics, and practical software**.
+ 
 
-<p align="center">
-  <img src="assets/nirmalya-portrait.jpg" alt="Portrait of Nirmalya Lenka" width="260" />
-</p>
-
-<p align="center">
   <strong>EMBEDDED SYSTEMS · IoT · ROBOTICS · ELECTRONICS</strong><br/>
   <sub>Design thoughtfully. Build incrementally. Verify with evidence.</sub>
 </p>
