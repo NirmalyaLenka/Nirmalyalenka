@@ -84,7 +84,7 @@ I like projects where the whole chain matters: understand the problem, choose th
 | Project | What it explores |
 |---|---|
 | [**SAFE-X**](https://github.com/NirmalyaLenka/SAFE-X-Project) | PPE-compliance and worker-access prototype combining computer vision, a dashboard, and RFID workflows |
-| [**SAFFRON-AERO**](https://github.com/NirmalyaLenka/air-conditioned-kesar-farming-usind-addaptive-ai) | Offline ESP32 climate-control work for saffron cultivation, phase-based settings, and recovery planning |
+| [**SAFFRON-AERO**](https://github.com/NirmalyaLenka/air-conditioned-kesar-farming-usind-adaptive-ai) | Offline ESP32 climate-control work for saffron cultivation, phase-based settings, and recovery planning |
 | [**Electronics & PCB Mentor**](https://github.com/NirmalyaLenka/electronics-project-pcb-mentor) | Electronics reference guides, component-selection notes, power and PCB fundamentals, and a Python trace-width estimator |
 | [**AccidentGuard**](https://github.com/NirmalyaLenka/AccidentGuard) | Embedded/IoT safety-oriented project |
 | [**SolarGuard Pro**](https://github.com/NirmalyaLenka/-SolarGuard-Pro-Wireless-Solar-Farm-Monitor) | Wireless solar-farm monitoring concept |
@@ -144,7 +144,7 @@ The repository's GitHub Actions workflow generates the contribution animation on
 
 - **Last updated:** 3 December 2026
 - **Review scope:** Profile README, creator portrait, selected project links, and existing profile animations.
-- **Changes:** Added a terminal-style creator panel and kept the existing animated hero, typing effect, GitHub activity cards, and contribution animation.
-- **Verification:** Confirmed the hero asset and portrait path are present in the repository. External cards and generated animations depend on their respective services/workflow; no application code or hardware behaviour is tested by this profile repository.
+- **Changes:** Refreshed `assets/profile-hero.svg` with an animated engineering HUD, circuit traces, microcontroller illustration, and terminal-style status panel. Kept the creator portrait, typing effect, GitHub activity cards, and contribution animation. Corrected the SAFFRON-AERO project link.
+- **Verification:** SVG and README changes were committed to `main` and fetched back from GitHub. The portrait asset path exists. External cards and generated animations depend on their respective services/workflow; no application code or hardware behaviour is tested by this profile repository.
 
 Questions, corrections, or collaboration: **[carmodbhai@gmail.com](mailto:carmodbhai@gmail.com)**.
