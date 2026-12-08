@@ -36,9 +36,11 @@ Third-party actions are pinned to the verified commit SHAs for the referenced ta
 
 ## First-run status and troubleshooting
 
-The workflow configuration and README paths have been aligned, but the generated files are not considered verified until a run succeeds. After the new workflow appears under **Actions**, run **Generate profile metrics → Run workflow** once. If publishing fails with a permission error, check **Settings → Actions → General → Workflow permissions** and permit the workflow to write repository contents.
+**Verified:** the initial workflow run completed successfully on 2026-12-08. [View run #1](https://github.com/NirmalyaLenka/Nirmalyalenka/actions/runs/48135605195). The `output` branch contains both snake SVGs and the generated 3D calendar themes at the paths referenced by the README.
 
-The README's snake and 3D-calendar images will remain unavailable until that first successful run publishes the `output` branch assets. External statistic cards are hosted by independent services; they can be cached, rate-limited, or temporarily unavailable.
+The workflow can also be started manually from **Actions → Generate profile metrics → Run workflow**. If a future run fails to publish with a permission error, check **Settings → Actions → General → Workflow permissions** and permit the workflow to write repository contents.
+
+External statistic cards are hosted by independent services; their refresh and caching policies vary, and they can be rate-limited or temporarily unavailable.
 
 ## Project-claim policy
 
