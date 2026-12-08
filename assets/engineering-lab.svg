@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="260" viewBox="0 0 820 260" font-family="Consolas, 'Courier New', monospace" role="img" aria-labelledby="t d">
+  <title id="t">Nirmalya's engineering lab map</title>
+  <desc id="d">Six connected nodes: Embedded Systems, IoT, Robotics, Computer Vision, Electronics / PCB, and Documentation, around a central node labelled engineering lab.</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#0f1b24"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </radialGradient>
+  </defs>
+  <rect width="820" height="260" rx="12" fill="url(#bg)" stroke="#21262d"/>
+
+  <!-- Static connections -->
+  <g stroke="#1f6f78" stroke-width="1.5" fill="none" opacity="0.8">
+    <line x1="410" y1="130" x2="150" y2="55"/>
+    <line x1="410" y1="130" x2="410" y2="40"/>
+    <line x1="410" y1="130" x2="670" y2="55"/>
+    <line x1="410" y1="130" x2="150" y2="205"/>
+    <line x1="410" y1="130" x2="410" y2="220"/>
+    <line x1="410" y1="130" x2="670" y2="205"/>
+  </g>
+
+  <!-- Animated signal paths -->
+  <g stroke="#67e8f9" stroke-width="1.5" fill="none" stroke-dasharray="6 10">
+    <line x1="410" y1="130" x2="150" y2="55"><animate attributeName="stroke-dashoffset" values="0;-32" dur="3s" repeatCount="indefinite"/></line>
+    <line x1="410" y1="130" x2="410" y2="40"><animate attributeName="stroke-dashoffset" values="0;-32" dur="2.4s" repeatCount="indefinite"/></line>
+    <line x1="410" y1="130" x2="670" y2="55"><animate attributeName="stroke-dashoffset" values="0;-32" dur="3.4s" repeatCount="indefinite"/></line>
+    <line x1="410" y1="130" x2="150" y2="205"><animate attributeName="stroke-dashoffset" values="0;-32" dur="2.8s" repeatCount="indefinite"/></line>
+    <line x1="410" y1="130" x2="410" y2="220"><animate attributeName="stroke-dashoffset" values="0;-32" dur="3.1s" repeatCount="indefinite"/></line>
+    <line x1="410" y1="130" x2="670" y2="205"><animate attributeName="stroke-dashoffset" values="0;-32" dur="2.6s" repeatCount="indefinite"/></line>
+  </g>
+
+  <!-- Center node -->
+  <circle cx="410" cy="130" r="38" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+  <text x="410" y="126" text-anchor="middle" font-size="12" fill="#58a6ff">engineering</text>
+  <text x="410" y="140" text-anchor="middle" font-size="12" fill="#58a6ff">lab</text>
+
+  <!-- Six domain nodes -->
+  <g font-size="13" text-anchor="middle">
+    <circle cx="150" cy="55" r="46" fill="#0d1117" stroke="#3fb950" stroke-width="1.5"/>
+    <text x="150" y="51" fill="#c9d1d9">Embedded</text>
+    <text x="150" y="66" fill="#c9d1d9">Systems</text>
+
+    <circle cx="410" cy="40" r="36" fill="#0d1117" stroke="#3fb950" stroke-width="1.5"/>
+    <text x="410" y="45" fill="#c9d1d9">IoT</text>
+
+    <circle cx="670" cy="55" r="46" fill="#0d1117" stroke="#3fb950" stroke-width="1.5"/>
+    <text x="670" y="51" fill="#c9d1d9">Robotics</text>
+    <text x="670" y="66" fill="#c9d1d9">&amp; Motion</text>
+
+    <circle cx="150" cy="205" r="46" fill="#0d1117" stroke="#3fb950" stroke-width="1.5"/>
+    <text x="150" y="201" fill="#c9d1d9">Computer</text>
+    <text x="150" y="216" fill="#c9d1d9">Vision</text>
+
+    <circle cx="410" cy="220" r="36" fill="#0d1117" stroke="#3fb950" stroke-width="1.5"/>
+    <text x="410" y="217" fill="#c9d1d9">Electronics</text>
+    <text x="410" y="230" fill="#c9d1d9">&amp; PCB</text>
+
+    <circle cx="670" cy="205" r="46" fill="#0d1117" stroke="#3fb950" stroke-width="1.5"/>
+    <text x="670" y="201" fill="#c9d1d9">Docs &amp;</text>
+    <text x="670" y="216" fill="#c9d1d9">Write-ups</text>
+  </g>
+
+  <!-- Pulsing status points -->
+  <g fill="#3fb950">
+    <circle cx="150" cy="55" r="3"><animate attributeName="opacity" values=".3;1;.3" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="670" cy="55" r="3"><animate attributeName="opacity" values="1;.3;1" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="150" cy="205" r="3"><animate attributeName="opacity" values=".3;1;.3" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="670" cy="205" r="3"><animate attributeName="opacity" values="1;.3;1" dur="2.1s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
