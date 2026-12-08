@@ -1,0 +1,60 @@
+name: Generate profile metrics
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: "23 0 * * *" # Daily at 00:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-metrics
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Generate and publish profile visuals
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Prepare generated asset directory
+        run: mkdir -p dist/assets/generated
+
+      - name: Generate contribution snake SVGs
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: NirmalyaLenka
+          outputs: |
+            dist/assets/generated/github-snake.svg
+            dist/assets/generated/github-snake-dark.svg?palette=github-dark
+
+      - name: Generate 3D contribution calendar
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: NirmalyaLenka
+
+      - name: Move 3D calendar into the publish directory
+        shell: bash
+        run: |
+          if [ ! -d profile-3d-contrib ]; then
+            echo "::error::3D contribution action did not create profile-3d-contrib/"
+            exit 1
+          fi
+          mkdir -p dist/assets/generated/profile-3d-contrib
+          cp -R profile-3d-contrib/. dist/assets/generated/profile-3d-contrib/
+
+      - name: Publish generated visuals to the output branch
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
