@@ -27,7 +27,7 @@
       <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0125;0.2208;0.2333;1" dur="24s" repeatCount="indefinite"/>
     </text>
     <text x="20" y="100" font-size="20" fill="#58a6ff">
-      <tspan>Nirmalya Lenka -- Embedded Systems &amp; IoT Engineer</tspan>
+      <tspan>Nirmalya Lenka -- Engineering Student</tspan>
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.2625;0.4708;0.4833;1" dur="24s" repeatCount="indefinite"/>
     </text>
     <text x="20" y="100" font-size="20" fill="#c9d1d9">
@@ -39,7 +39,7 @@
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.75;0.7625;0.9708;0.9833;1" dur="24s" repeatCount="indefinite"/>
     </text>
 
-    <text x="20" y="130" font-size="13" fill="#484f58">Odisha, India -- open to internships in embedded systems and IoT</text>
+    <text x="20" y="130" font-size="13" fill="#484f58">Odisha, India -- Embedded Systems, IoT, and Robotics</text>
   </g>
 </svg>
 
